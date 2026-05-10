@@ -1,0 +1,354 @@
+/* =========================
+   STICKY NAVBAR
+========================= */
+.top-nav{
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+
+    width: 100%;
+
+    background: rgba(5,5,5,0.95);
+    backdrop-filter: blur(10px);
+
+    border-bottom: 2px solid #00eaff;
+
+    padding: 12px 20px;
+}
+
+/* =========================
+   DESKTOP MENU
+========================= */
+.site-menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* MENU LINKS */
+.site-menu a{
+    color: white;
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 12px 18px;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+/* HOVER */
+.site-menu a:hover{
+    background: rgba(0,234,255,0.15);
+    color: #00eaff;
+}
+
+/* =========================
+   HAMBURGER BUTTON
+========================= */
+.hamburger-box{
+    display: none;
+
+    width: 55px;
+    height: 45px;
+
+    background: black;
+    border: 2px solid #00eaff;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+}
+
+/* LINES */
+.hamburger-line{
+    width: 28px;
+    height: 3px;
+
+    background: #00eaff;
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+/* ANIMATION */
+.hamburger-box.active .hamburger-line:nth-child(1){
+    transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger-box.active .hamburger-line:nth-child(2){
+    opacity: 0;
+}
+
+.hamburger-box.active .hamburger-line:nth-child(3){
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width:768px){
+
+    /* NAVBAR FIX */
+    .top-nav{
+        display:flex;
+        justify-content:flex-end;
+        align-items:center;
+        position:relative;
+    }
+
+    /* SHOW BURGER */
+    .hamburger-box{
+        display:flex;
+        z-index:10001;
+    }
+
+    /* MOBILE MENU */
+    .site-menu{
+        position: fixed;
+
+        top: 70px;
+        right: -260px;
+
+        width: 250px;
+        height: auto;
+
+        background: rgba(0,0,0,0.97);
+
+        flex-direction: column;
+        align-items: center;
+
+        padding: 20px;
+
+        border-left: 2px solid #00eaff;
+        border-bottom: 2px solid #00eaff;
+
+        transition: right 0.3s ease;
+
+        gap: 10px;
+    }
+
+    /* OPEN MENU */
+    .site-menu.active{
+        right: 0;
+    }
+
+    /* BIGGER BUTTONS FOR EASY CLICK */
+    .site-menu a{
+        width: 100%;
+
+        padding: 16px 20px;
+
+        font-size: 20px;
+
+        border-radius: 8px;
+
+        text-align:center;
+    }
+}
+@media (min-width: 1100px) {
+}
+      body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #000000;
+      color: #e6e6e6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .welcome {
+      text-align: center;
+      padding: 90px 20px;
+      background: url('https://img.freepik.com/free-photo/grunge-black-concrete-textured-background_53876-124541.jpg?semt=ais_incoming&w=740&q=80') center/cover no-repeat;
+      background-color: rgba(0, 0, 0, 0.65);
+      background-blend-mode: overlay;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .welcome h1 {
+      font-size: 54px;
+      font-weight: 900;
+      color: #00eaff;
+      text-shadow: 0 0 15px #00eaff;
+    }
+
+    .welcome p {
+      font-size: 20px;
+      max-width: 650px;
+      margin: 12px auto;
+      opacity: 0.95;
+    }
+    .hero {
+      background: url(pic6.gif) center/cover no-repeat;
+      height: 92vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      animation: fadeIn 1.7s ease;
+    }
+    video {
+    width: 25%;
+    height: auto;
+}
+
+    /*try*/
+    .tagged-user {
+  color: #0078d4; /* Blue color similar to Facebook's */
+  text-decoration: none; /* No underline */
+  font-weight: bold;
+}
+
+.tagged-user:hover {
+  text-decoration: underline; /* Underline when hovered */
+}
+
+
+    .hero h1 {
+      font-size: 60px;
+      font-weight: 900;
+      margin: 0;
+      color: #ffb400;
+      text-shadow: 0 0 12px #ffb400;
+    }
+
+    .hero p {
+      font-size: 22px;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    /* Navigation */
+    nav {
+      background: #0a0a0a;
+      padding: 15px 0;
+      text-align: center;
+      border-bottom: 2px solid #1a1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #d7d7d7;
+      margin: 0 25px;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00eaff;
+      text-shadow: 0 0 12px #00eaff;
+    }
+
+    /* Main Section Container IMAGES & BORDER */
+    .section {
+      width: 100%;
+      max-width: 1200px;
+      margin: 40px auto;
+      background: #0d0d0d;
+      padding: 50px;
+      border-radius: 14px;
+      border: 1px solid #202020;
+      box-shadow: 0 0 25px rgba(0, 238, 255, 0.1);
+      animation: fadeIn 1.2s ease;
+    }
+    .collage {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.collage img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+
+    .section h2 {
+      margin-top: 0;
+      border-left: 6px solid #ffb400;
+      padding-left: 12px;
+      font-size: 32px;
+      font-weight: 800;
+      color: #ffb400;
+      text-shadow: 0 0 10px #ffb400;
+    }
+
+    .section p {
+      font-size: 17px;
+      opacity: 0.95;
+    }
+
+    
+    .section-cards {
+      display: flex;
+      justify-content: center;  
+      align-items: center;
+      gap: 20px;  
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .section-card {
+      width: 180px;
+      height: 200px;
+      background: #1a1a1a;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      transition: transform 0.2s, background-color 0.2s;
+      text-align: center;
+      font-weight: bold;
+      font-size: 20px;
+      color: #fff;
+      border: 2px solid #333;
+      box-shadow: 0 0 18px rgba(0, 238, 255, 0.1);
+      user-select: none;
+    }
+
+    .section-card:hover {
+      background-color: #222;
+      transform: scale(1.05);
+      box-shadow: 0 0 22px #00eaff;
+    }
+
+    .section-card:active {
+      transform: scale(0.98);
+    }
+ 
+ 
+/* FOOTER */
+.site-footer {
+    background: #0a0a0a;
+    padding: 30px 20px;
+    margin-top: 50px;
+    text-align: center;
+    border-top: 2px solid #00eaff;
+    box-shadow: 0 -2px 12px rgba(0, 238, 255, 0.15);
+
+    /* Ensures perfect centering for all content */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
